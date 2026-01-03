@@ -1,0 +1,12 @@
+__pycache__/
+
+.env
+env/
+
+db.sqlite3
+
+/media/
+/static/
+
+cache
+.pytest_cache/
